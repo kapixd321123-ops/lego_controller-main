@@ -1,0 +1,2 @@
+chmod +x start_mac.sh
+./start_mac.sh
